@@ -52,3 +52,13 @@ ls static
 npm start
 ```
 ![image](https://cloud.githubusercontent.com/assets/656739/5357694/90a6f322-7fa2-11e4-93b8-5adca4d6f56a.png)
+
+8) open a new Terminal window
+
+![image](https://cloud.githubusercontent.com/assets/656739/5357729/f7c6a82c-7fa2-11e4-9c8c-e18ea7a235e9.png)
+
+9) open TM UI in a browser to confirm that it is running ok
+```
+open http://127.0.0.1:1337
+```
+![image](https://cloud.githubusercontent.com/assets/656739/5357706/b12a5cb0-7fa2-11e4-812e-f7d47dcb8393.png)
