@@ -62,3 +62,19 @@ npm start
 open http://127.0.0.1:1337
 ```
 ![image](https://cloud.githubusercontent.com/assets/656739/5357706/b12a5cb0-7fa2-11e4-812e-f7d47dcb8393.png)
+
+10) back in the repo root, cd into the QA folder and run npm install
+```
+cd ~/GitHub_REPOS/_QA_Tests/9-dec-2014/TM_4_0_Design
+cd QA
+cd npm install
+```
+![image](https://cloud.githubusercontent.com/assets/656739/5357769/61ac751e-7fa3-11e4-9317-bc1771629674.png)
+
+![image](https://cloud.githubusercontent.com/assets/656739/5357772/7a12757c-7fa3-11e4-8350-0efbc3308e32.png)
+
+11) run tests
+```
+npm test
+```
+![image](https://cloud.githubusercontent.com/assets/656739/5357797/e8b27644-7fa3-11e4-9454-43407659d7f3.png)
