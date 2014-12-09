@@ -77,4 +77,5 @@ cd npm install
 ```
 npm test
 ```
-![image](https://cloud.githubusercontent.com/assets/656739/5357797/e8b27644-7fa3-11e4-9454-43407659d7f3.png)
+![image](https://cloud.githubusercontent.com/assets/656739/5364582/a4e24000-7fdc-11e4-81c4-5ce8a0753a01.png)
+
