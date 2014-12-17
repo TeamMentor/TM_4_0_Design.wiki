@@ -1,0 +1,1 @@
+This wiki will have an explanation of the multiple options that work on [package.json](https://github.com/TeamMentor/TM_4_0_Design/blob/master/package.json)
