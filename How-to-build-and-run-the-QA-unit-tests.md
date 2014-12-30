@@ -36,7 +36,7 @@ open http://127.0.0.1:1337
 ```
 cd ~/GitHub_REPOS/_QA_Tests/30-dec-2014/TM_4_0_Design
 cd QA
-cd npm install
+npm install
 ```
 
 ![image](https://cloud.githubusercontent.com/assets/656739/5581784/6cd4277e-9057-11e4-924c-b14616b9c052.png)
