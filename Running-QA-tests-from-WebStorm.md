@@ -84,3 +84,7 @@ the change shown above broke the test, the one bellow fixed it
 
 ![image](https://cloud.githubusercontent.com/assets/656739/5582216/c80d1672-905d-11e4-95bb-8721e615ffca.png)
 
+
+14) you can ignore the WebStorm watchers 
+
+For now... :)
