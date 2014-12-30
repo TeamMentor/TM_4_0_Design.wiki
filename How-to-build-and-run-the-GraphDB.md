@@ -1,3 +1,5 @@
+This is how to install the [TM_4_0_GraphDB](https://github.com/TeamMentor/TM_4_0_GraphDB) on OSX
+
 1. clone repo, install dependencies and start server
 
 ```
@@ -21,3 +23,6 @@ which will build the DB and look like this (first time might take about 1 or 2 m
 http://127.0.0.1:1332/data/tm-uno/queries/graph-wide
 ```
 ![image](https://cloud.githubusercontent.com/assets/656739/5497179/db4ecdd0-8706-11e4-9fe3-c43a5f6eaf51.png)
+
+
+Note: if you are on windows, see [this comment](https://github.com/TeamMentor/TM_4_0_Design/issues/81#issuecomment-65005518) for more detailed instructions
