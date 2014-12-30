@@ -55,5 +55,5 @@ Note: there might be a couple tests that are failing, but most should pass
 
 There are two possible reasons for these tests:
 
-1. you need to also run the https://github.com/TeamMentor/TM_4_0_GraphDB graphDb
+1. you need to also install and run the graphDb, see [[How to build and run the GraphDB]]
 2. this has not been done [Add special test to 'wake-up' TeamMentor 3.5 server](https://github.com/TeamMentor/TM_4_0_Design/issues/172) 
