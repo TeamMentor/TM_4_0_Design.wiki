@@ -4,78 +4,55 @@
 git clone git@github.com:TeamMentor/TM_4_0_Design.git
 ```
 
-![image](https://cloud.githubusercontent.com/assets/656739/5357555/f4336fda-7fa0-11e4-8d80-ed6dc66563b3.png)
+![image](https://cloud.githubusercontent.com/assets/656739/5581636/7fd5ed96-9055-11e4-9c87-ed72a7450dee.png)
 
-2) cd into TM_4_0_Design and checkout Issue_80_Jade_Cleanup branch
+2) cd into TM_4_0_Design and run npm install
 ```
 cd TM_4_0_Design/
-git checkout Issue_80_Jade_Cleanup 
-```
-
-![image](https://cloud.githubusercontent.com/assets/656739/5357605/800e8238-7fa1-11e4-8e02-32fcd7b0d81b.png)
-
-3) confirm that commits match [lasted commits on GitHub](https://github.com/TeamMentor/TM_4_0_Design/commits/Issue_80_Jade_Cleanup)
-
-```
-git log graph --pretty=oneline -10
-```
-
-![image](https://cloud.githubusercontent.com/assets/656739/5357609/892e4a74-7fa1-11e4-91e2-fe75eca84ce6.png)
-
-4) run npm install
-```
 npm install
 ``` 
+![image](https://cloud.githubusercontent.com/assets/656739/5581661/c63c2a20-9055-11e4-8a38-41a2ac684679.png)
+![image](https://cloud.githubusercontent.com/assets/656739/5581662/ce3a4a90-9055-11e4-889a-656e86201d86.png)
 
-![image](https://cloud.githubusercontent.com/assets/656739/5357645/0a0da572-7fa2-11e4-8944-d73b0d72ef93.png)
-
-5) go into the build folder and also npm install
-```
-cd build
-npm install
-```
-![image](https://cloud.githubusercontent.com/assets/656739/5357675/5185d852-7fa2-11e4-9d4d-c11bf057df03.png)
-
-6) run build
+3) start TM
 
 ```
-npm run build
-```
-
-![image](https://cloud.githubusercontent.com/assets/656739/5357684/675fb7e2-7fa2-11e4-8da9-26ec401b1927.png)
-
-7) go back to root, confirm that we have a new 'static' folder and start TM UI
-
-```
-cd ..
-ls static
 npm start
 ```
-![image](https://cloud.githubusercontent.com/assets/656739/5357694/90a6f322-7fa2-11e4-93b8-5adca4d6f56a.png)
 
-8) open a new Terminal window
+![image](https://cloud.githubusercontent.com/assets/656739/5581680/14f80508-9056-11e4-9c7a-e0e0b7a5c66d.png)
 
-![image](https://cloud.githubusercontent.com/assets/656739/5357729/f7c6a82c-7fa2-11e4-9c8c-e18ea7a235e9.png)
+4) open a new Terminal window and open TM UI in a browser to confirm that it is running ok
 
-9) open TM UI in a browser to confirm that it is running ok
 ```
 open http://127.0.0.1:1337
 ```
+
+![image](https://cloud.githubusercontent.com/assets/656739/5581733/cb626c16-9056-11e4-976d-5790fe2deb67.png)
+
 ![image](https://cloud.githubusercontent.com/assets/656739/5357706/b12a5cb0-7fa2-11e4-812e-f7d47dcb8393.png)
 
-10) back in the repo root, cd into the QA folder and run npm install
+5) back in the repo root, cd into the QA folder and run npm install
 ```
-cd ~/GitHub_REPOS/_QA_Tests/9-dec-2014/TM_4_0_Design
+cd ~/GitHub_REPOS/_QA_Tests/30-dec-2014/TM_4_0_Design
 cd QA
 cd npm install
 ```
-![image](https://cloud.githubusercontent.com/assets/656739/5357769/61ac751e-7fa3-11e4-9317-bc1771629674.png)
 
-![image](https://cloud.githubusercontent.com/assets/656739/5357772/7a12757c-7fa3-11e4-8350-0efbc3308e32.png)
+![image](https://cloud.githubusercontent.com/assets/656739/5581784/6cd4277e-9057-11e4-924c-b14616b9c052.png)
 
-11) run tests
+![image](https://cloud.githubusercontent.com/assets/656739/5581785/74ede1ca-9057-11e4-884f-8c4f253631bb.png)
+
+6)run tests (with a chrome/NWR window opening up)
 ```
 npm test
 ```
-![image](https://cloud.githubusercontent.com/assets/656739/5364582/a4e24000-7fdc-11e4-81c4-5ce8a0753a01.png)
+![image](https://cloud.githubusercontent.com/assets/656739/5581804/bfd5f358-9057-11e4-8ca4-2bdf97143107.png)
 
+Note: there might be a couple tests that are failing, but most should pass
+
+![image](https://cloud.githubusercontent.com/assets/656739/5581814/d6c2e68e-9057-11e4-833e-faa29dd8328a.png)
+
+There are two possible reasons for these tests:
+a) you need to also run the https://github.com/TeamMentor/TM_4_0_GraphDB graphDb
+b) this has not been done [Add special test to 'wake-up' TeamMentor 3.5 server](https://github.com/TeamMentor/TM_4_0_Design/issues/172) 
