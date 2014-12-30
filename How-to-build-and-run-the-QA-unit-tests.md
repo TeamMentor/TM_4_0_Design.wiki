@@ -54,5 +54,6 @@ Note: there might be a couple tests that are failing, but most should pass
 ![image](https://cloud.githubusercontent.com/assets/656739/5581814/d6c2e68e-9057-11e4-833e-faa29dd8328a.png)
 
 There are two possible reasons for these tests:
-a) you need to also run the https://github.com/TeamMentor/TM_4_0_GraphDB graphDb
-b) this has not been done [Add special test to 'wake-up' TeamMentor 3.5 server](https://github.com/TeamMentor/TM_4_0_Design/issues/172) 
+
+1. you need to also run the https://github.com/TeamMentor/TM_4_0_GraphDB graphDb
+2. this has not been done [Add special test to 'wake-up' TeamMentor 3.5 server](https://github.com/TeamMentor/TM_4_0_Design/issues/172) 
