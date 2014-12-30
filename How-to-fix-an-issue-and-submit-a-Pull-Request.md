@@ -42,7 +42,7 @@ As you can see on [Add asserts for new Login page content ](https://github.com/T
 
 ![image](https://cloud.githubusercontent.com/assets/656739/5582384/ea4032c6-9060-11e4-99b8-c56be91b385d.png)
 
-The issue affects the **team-mentor-summary** JADE minix which is used on the **Login** page
+The issue affects the **team-mentor-summary** JADE mixin which is used on the **Login** page
 
 ![](https://cloud.githubusercontent.com/assets/656739/5485322/94a8e868-8691-11e4-83c3-7fdae3bd2f8e.png)
 
