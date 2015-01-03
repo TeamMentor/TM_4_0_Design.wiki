@@ -23,7 +23,7 @@ Shared libraries shared by both Design and GraphDB, including API to access the 
 
 QA/Integration tests for 4.0 UI
 
-[![Build Status][qa-travis-img]][graph-travis-url]
+[![Build Status][qa-travis-img]][qa-travis-url]
 
 
 [design-url]:https://github.com/TeamMentor/TM_4_0_Design
