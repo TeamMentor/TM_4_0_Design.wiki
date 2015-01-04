@@ -21,7 +21,7 @@ Shared libraries shared by both Design and GraphDB, including API to access the 
 
 ### [TM_4_0_QA][qa-url]
 
-QA/Integration tests for 4.0 UI
+QA/Integration tests for 4.0 UI. Note that for this **TM_4_0_QA** repo, travis is currently configured to also run **TM_4_0_Design** and **TM_4_0_GraphDB** tests, which will break the build [if some tests fail](https://github.com/TeamMentor/TM_4_0_Design/issues/190#issue-53312383).
 
 [![Build Status][qa-travis-img]][qa-travis-url]
 
