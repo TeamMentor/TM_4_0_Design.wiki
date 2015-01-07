@@ -9,6 +9,7 @@ This list contains the mapping of the know security issues that we are aware of 
 ##### Under review:
  * [Due to NodeJs Express static mapper, TM Design allows download of static files](https://github.com/TeamMentor/TM_4_0_Design/issues/206)
  * [GraphDB randomly fails.](https://github.com/TeamMentor/TM_4_0_Design/issues/191)
+ * [Express Session is using a weak and shared secret](https://github.com/TeamMentor/TM_4_0_Design/issues/209)
 
 ##### Accepted:
  * [No protection for CSRF](https://github.com/TeamMentor/TM_4_0_Design/issues/207)
