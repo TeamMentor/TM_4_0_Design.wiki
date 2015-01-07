@@ -11,12 +11,15 @@ This list contains the mapping of the know security issues that we are aware of 
  * [GraphDB randomly fails.](https://github.com/TeamMentor/TM_4_0_Design/issues/191)
  * [Express Session is using a weak and shared secret](https://github.com/TeamMentor/TM_4_0_Design/issues/209)
 
-##### Accepted:
- * [No protection for CSRF](https://github.com/TeamMentor/TM_4_0_Design/issues/207)
-
-##### To fix:
+##### To fix / to do:
  * [Run node websites in SSL](https://github.com/TeamMentor/TM_4_0_Design/issues/147)
  * [No security headers](https://github.com/TeamMentor/TM_4_0_Design/issues/208)
+ * [Write XSS fuzzing tests for forms used in 4.0](https://github.com/TeamMentor/TM_4_0_Design/issues/210)
+
+
+##### Accepted (no fix):
+ * [No protection for CSRF](https://github.com/TeamMentor/TM_4_0_Design/issues/207)
+
 
 ##### Fixed:
  * [NodeTM should connect to TM 3.5 backend over SSL and authenticate itself through ether SSO or session cookie](https://github.com/TeamMentor/TM_4_0_Design/issues/90)
