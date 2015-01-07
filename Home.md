@@ -9,3 +9,6 @@ See the [[TM-Repos-build-status]] page for the build status of the 4.0 repos, an
 * [[Running QA tests from WebStorm]]
 * [[How to fix an issue and submit a Pull Request]]
 * [[Troubleshooting running QA scripts]]
+
+####Security
+See [[TM 4.0 Security]] page for more details
