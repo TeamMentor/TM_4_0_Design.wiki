@@ -20,7 +20,7 @@ This list contains the mapping of the know security issues that we are aware of 
 
 ##### Fixed:
  * [NodeTM should connect to TM 3.5 backend over SSL and authenticate itself through ether SSO or session cookie](https://github.com/TeamMentor/TM_4_0_Design/issues/90)
- * [[Support storage of auto tokens in local config file](https://github.com/TeamMentor/TM_4_0_Design/issues/178)
+ * [Support storage of auto tokens in local config file](https://github.com/TeamMentor/TM_4_0_Design/issues/178)
 
 ####TM Attack surface
 
