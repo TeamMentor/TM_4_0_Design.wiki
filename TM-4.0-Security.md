@@ -1,0 +1,32 @@
+#### Security related Issues
+
+This list contains the mapping of the know security issues that we are aware of on TM 4.0, namely:
+ 
+* what we're working on (and want to fix before release)
+* the ones we have accepted its risk 
+* the ones that have been fixed 
+
+##### Under review:
+ * [Due to NodeJs Express static mapper, TM Design allows download of static files](https://github.com/TeamMentor/TM_4_0_Design/issues/206)
+ * [GraphDB randomly fails.](https://github.com/TeamMentor/TM_4_0_Design/issues/191)
+
+##### Accepted:
+ * [No protection for CSRF](https://github.com/TeamMentor/TM_4_0_Design/issues/207)
+
+##### To fix:
+ * [Run node websites in SSL](https://github.com/TeamMentor/TM_4_0_Design/issues/147)
+ * [No security headers](https://github.com/TeamMentor/TM_4_0_Design/issues/208)
+
+##### Fixed:
+ * [NodeTM should connect to TM 3.5 backend over SSL and authenticate itself through ether SSO or session cookie](https://github.com/TeamMentor/TM_4_0_Design/issues/90)
+ * [[Support storage of auto tokens in local config file](https://github.com/TeamMentor/TM_4_0_Design/issues/178)
+
+####TM Attack surface
+
+See the test [routes.test.coffee](https://github.com/TeamMentor/TM_4_0_Design/blob/master/node/tests/routes/routes.test.coffee#L5-L35) for the full mapping of all actions possible (i.e. the attack surface)
+
+####Reporting a security vulnerability in TM 4.0
+
+If you find a security issue with TM 4.0 please report it to us (using dinis.cruz@securityinnovation.com). 
+
+If you want to have a go at find issues in TM 4.0 see [Please hack TeamMentor 3.4.1 (learn, maybe be paid or even get a job)](http://blog.diniscruz.com/2014/05/please-hack-teammentor-341-learn-maybe.html) for some details of what we have in the past (we will try to something similar one TM 4.0 is closer to release)
