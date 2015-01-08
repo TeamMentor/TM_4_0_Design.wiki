@@ -9,6 +9,36 @@ npm install
 npm run dev
 ```
 
+2. Create a user and generate an auth token for the user in TM 3.5 backend
+
+To create token.
+1. Create the user
+2. Execute the below from this link: https://tmdev01-uno.teammentor.net/html_pages/ControlPanel/CSharp_REPL/Repl.html
+NOTE: Use the appropriate 3.5 backend URL above and  replase "username" with the username created in the script below, make sure to keep the quotes.
+```
+var tmUser     = "<username>".tmUser();
+var authToken  = tmUser.add_AuthToken();
+return authToken;
+
+//using TeamMentor.CoreLib;
+//O2Ref:TeamMentor.Schemas.dll
+//O2Ref:TeamMentor.Users.dll
+//O2Ref:TeamMentor.Asmx.dll
+```
+
+3. Put the generated token into the config file .tm-Config in the root directory of GraphDB
+File should look like this.
+
+```
+{
+  "tm_User": {
+                "username": "<tm_userName>",
+                "token": "<token>"
+             }
+}
+```
+
+
 2. trigger a DB load and rebuild (first time this might take about 1m)
 
 ```
