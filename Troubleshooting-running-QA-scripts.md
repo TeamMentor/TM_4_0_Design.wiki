@@ -1,6 +1,6 @@
 Here are a number of issues that can occur when running [[How to build and run the QA unit tests]]
 
-### Error: "Errors with the GraphDB"
+### "Errors with the GraphDB"
 
 When having issues with the GraphDB (which is a bit temperamental at the moment), start by checking the state of its graphs. Namely:
 
