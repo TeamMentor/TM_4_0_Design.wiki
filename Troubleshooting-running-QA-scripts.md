@@ -22,7 +22,7 @@ query). If you see NA here, there is something wrong with the data loaded:
 
 If your graphs don't look like the images above, you might need to reload the data, see instructions here [How to build and run the GraphDB](https://github.com/TeamMentor/TM_4_0_Design/wiki/How-to-build-and-run-the-GraphDB)
 
-Also check if you have the **.tm-Config.json** file (as described in [Support storage of auto tokens in local config file](https://github.com/TeamMentor/TM_4_0_Design/issues/178). If you don't, your local server will not be able to download content from the up-stream TM server)
+Also check if you have the **.tm-Config.json** file,as described in [Support storage of auto tokens in local config file](https://github.com/TeamMentor/TM_4_0_Design/issues/178). If you don't, your local server will not be able to download content from the up-stream TM server, and you should get an error similar to [Error in TM_4_0_GraphDB : cannot call next() after end()](https://github.com/TeamMentor/TM_4_0_Design/issues/219)
 
 ### Error: "Chosen tab does not support inspection"
 
