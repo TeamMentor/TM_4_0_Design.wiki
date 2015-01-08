@@ -26,3 +26,5 @@ http://127.0.0.1:1332/data/tm-uno/queries/graph-wide
 
 
 Note: if you are on windows, see [this comment](https://github.com/TeamMentor/TM_4_0_Design/issues/81#issuecomment-65005518) for more detailed instructions
+
+If you are still having issues, take a look at the "Errors with the GraphDB" section of [[Troubleshooting running QA scripts]]
