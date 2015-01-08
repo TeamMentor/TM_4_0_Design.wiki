@@ -20,6 +20,10 @@ query). If you see NA here, there is something wrong with the data loaded:
 ![image](https://cloud.githubusercontent.com/assets/656739/5665211/b8d3a7dc-974e-11e4-9019-9ac92d1cba5f.png)
 
 
+If your graphs don't look like the images above, you might need to reload the data, see instructions here [How to build and run the GraphDB](https://github.com/TeamMentor/TM_4_0_Design/wiki/How-to-build-and-run-the-GraphDB)
+
+Also check if you have the **.tm-Config.json** file (as described in [Support storage of auto tokens in local config file](https://github.com/TeamMentor/TM_4_0_Design/issues/178). If you don't, your local server will not be able to download content from the up-stream TM server)
+
 ### Error: "Chosen tab does not support inspection"
 
 This means that there is already an running browser under the control of an QA script. The Browser (i.e. chrome as wrapped by [node-webkit-repl](https://github.com/o2platform/node-webkit-repl)) is currently set to listen on port 57777. The problem is that there is an limitation with Chrome Dev tools where only one connection is allowed.
