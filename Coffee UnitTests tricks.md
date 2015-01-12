@@ -37,6 +37,27 @@ We can further clean this by using the **using** method, with @ representing the
       @.graph_To_Triplets.assert_Is_Function()
 ```
 
+Here is another example from [Jade-Service.test.coffee](https://github.com/TeamMentor/TM_4_0_Design/blob/master/node/tests/services/Jade-Service.test.coffee)
+
+```coffee
+    it 'check Jade-Service ctor', ()->
+        using new Jade_Service(),->
+            @.assert_Is_Object()
+
+            @.config        .assert_Is_Object()
+            @.target_Folder .assert_Is_String()
+            @.repo_Path     .folder_Name().assert_Is('TM_4_0_Design')
+            @.mixins_Folder .folder_Name().assert_Is('_mixins')
+            @.mixin_Extends .assert_Is('../_layouts/page_clean')
+
+            @.compileJadeFileToDisk.assert_Is_Function()
+            @.calculateTargetPath  .assert_Is_Function()
+            @.enableCache          .assert_Is_Function()
+            @.cacheEnabled         .assert_Is_Function()
+
+            @.target_Folder         .assert_Is(@.config.jade_Compilation)
+```
+
 #### Checking if there is already an server running on a particular port
 
 Using something like:
