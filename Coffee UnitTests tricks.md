@@ -1,3 +1,41 @@
+####Making code more readable
+
+Here is a type of code that I find harder to read
+
+```  it 'check ctor',->
+    expect(Dot_Service                 ).to.be.an  ('function')
+    expect(dotService                  ).to.be.an  ('object'  )
+    expect(dotService.dot              ).to.be.an  ('object'  )
+    expect(dotService.dot_To_Graph     ).to.be.an  ('function')
+    expect(dotService.dot_To_Triplets  ).to.be.an  ('function')
+    expect(dotService.graph_To_Triplets).to.be.an  ('function')
+```
+
+First thing we can do is to replace the expects with the fluent node assert_Is_***** methods
+
+```
+  it 'check ctor',->
+    Dot_Service                 .assert_Is_Function()
+    dotService                  .assert_Is_Object()
+    dotService.dot              .assert_Is_Object()
+    dotService.dot_To_Graph     .assert_Is_Function()
+    dotService.dot_To_Triplets  .assert_Is_Function()
+    dotService.graph_To_Triplets.assert_Is_Function()
+```
+
+We can further clean this by using the **using** method, with @ representing the object passed as a parameter to using
+
+```
+  it 'check ctor',->
+    Dot_Service.assert_Is_Function()
+    using dotService, ->
+      @                  .assert_Is_Object()
+      @.dot              .assert_Is_Object()
+      @.dot_To_Graph     .assert_Is_Function()
+      @.dot_To_Triplets  .assert_Is_Function()
+      @.graph_To_Triplets.assert_Is_Function()
+```
+
 #### Checking if there is already an server running on a particular port
 
 Using something like:
