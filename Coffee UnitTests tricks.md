@@ -12,7 +12,7 @@ Here is a type of code that I find harder to read
     expect(dotService.graph_To_Triplets).to.be.an  ('function')
 ```
 
-First thing we can do is to replace the expects with the fluent node assert_Is_***** methods
+First thing we can do is to replace the expects with the fluent node **assert_Is_{type}** methods
 
 ```coffee
   it 'check ctor',->
