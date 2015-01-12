@@ -2,7 +2,8 @@
 
 Here is a type of code that I find harder to read
 
-```  it 'check ctor',->
+```coffee
+  it 'check ctor',->
     expect(Dot_Service                 ).to.be.an  ('function')
     expect(dotService                  ).to.be.an  ('object'  )
     expect(dotService.dot              ).to.be.an  ('object'  )
@@ -13,7 +14,7 @@ Here is a type of code that I find harder to read
 
 First thing we can do is to replace the expects with the fluent node assert_Is_***** methods
 
-```
+```coffee
   it 'check ctor',->
     Dot_Service                 .assert_Is_Function()
     dotService                  .assert_Is_Object()
@@ -25,7 +26,7 @@ First thing we can do is to replace the expects with the fluent node assert_Is_*
 
 We can further clean this by using the **using** method, with @ representing the object passed as a parameter to using
 
-```
+```coffee
   it 'check ctor',->
     Dot_Service.assert_Is_Function()
     using dotService, ->
