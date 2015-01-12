@@ -1,6 +1,6 @@
 #### Checking if there is already an server running on a particular port
 
-using something like:
+Using something like:
 ```coffee
         request  server.url(), (error, response, data)->
           do(()->done();return;)    if (error == null)  # means the server is already running
