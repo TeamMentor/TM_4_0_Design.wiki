@@ -6,8 +6,9 @@ Design files (no data, just design)
 
 | MASTER | DEV     | Lucy | Michael | Salle |
 |--------|---------|------|---------|-------|
-| [![Build Status][design-travis-img]][design-travis-url] [![Coverage Status][design-coveralls-img]][design-coveralls-url]      |   [![Build Status][dev-design-travis-img]][design-travis-url]  |  [![Build Status][lucy-design-travis-img]][design-travis-url]  |  [![Build Status][michael-design-travis-img]][michael-design-travis-url]  | [![Build Status][salle-design-travis-img]][salle-design-travis-url]  |
+| [![Build Status][design-travis-img]][design-travis-url]   |   [![Build Status][dev-design-travis-img]][design-travis-url]  |  [![Build Status][lucy-design-travis-img]][design-travis-url]  |  [![Build Status][michael-design-travis-img]][michael-design-travis-url]  | [![Build Status][salle-design-travis-img]][salle-design-travis-url]  |
 
+Code Coverage (Master): [![Coverage Status][design-coveralls-img]][design-coveralls-url]  
 ####[TM_4_0_GraphDB][graph-url] 
 
 GraphDB that powers the ui (data, no design)
