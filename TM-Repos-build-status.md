@@ -4,9 +4,9 @@ This page contains the badges for the main TM 4.0 repos
 
 Design files (no data, just design)
 
-| MASTER | DEV     | Michael | Salle |
-|--------|---------|---------|-------|
-| [![Build Status][design-travis-img]][design-travis-url] [![Coverage Status][design-coveralls-img]][design-coveralls-url]      |   [![Build Status][dev-design-travis-img]][design-travis-url]  |    [![Build Status][michael-design-travis-img]][michael-design-travis-url]  | [![Build Status][salle-design-travis-img]][salle-design-travis-url]  |
+| MASTER | DEV     | Lucy | Michael | Salle |
+|--------|---------|------|---------|-------|
+| [![Build Status][design-travis-img]][design-travis-url] [![Coverage Status][design-coveralls-img]][design-coveralls-url]      |   [![Build Status][dev-design-travis-img]][design-travis-url]  |  [![Build Status][lucy-design-travis-img]][design-travis-url]  |  [![Build Status][michael-design-travis-img]][michael-design-travis-url]  | [![Build Status][salle-design-travis-img]][salle-design-travis-url]  |
 
 ####[TM_4_0_GraphDB][graph-url] 
 
@@ -52,6 +52,7 @@ QA/Integration tests for 4.0 UI. Note that for this **TM_4_0_QA** repo, travis i
 
 
 [dev-design-travis-img]: https://api.travis-ci.org/TeamMentor/TM_4_0_Design.svg?branch=Dev
+[lucy-design-travis-img]: https://api.travis-ci.org/TeamMentor/TM_4_0_Design.svg?branch=Dev
 
 [michael-design-travis-img]: https://api.travis-ci.org/michaelhidalgo/TM_4_0_Design.svg
 [michael-design-travis-url]: https://travis-ci.org/michaelhidalgo/TM_4_0_Design
