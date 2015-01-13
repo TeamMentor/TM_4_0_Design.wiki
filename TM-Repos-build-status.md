@@ -51,10 +51,10 @@ QA/Integration tests for 4.0 UI. Note that for this **TM_4_0_QA** repo, travis i
 [qa-travis-url]: https://travis-ci.org/TeamMentor/TM_4_0_QA
 
 
-[dev-design-travis-img]: https://travis-ci.org/TeamMentor/node-teammentor.svg?branch=Dev
+[dev-design-travis-img]: https://api.travis-ci.org/TeamMentor/TM_4_0_Design.svg?branch=Dev
 
-[michael-design-travis-img]: https://travis-ci.org/michaelhidalgo/TM_4_0_Design.svg
+[michael-design-travis-img]: https://api.travis-ci.org/michaelhidalgo/TM_4_0_Design.svg
 [michael-design-travis-url]: https://travis-ci.org/michaelhidalgo/TM_4_0_Design
-[salle-design-travis-img]: https://travis-ci.org/tekgirl77/TM_4_0_Design.svg
+[salle-design-travis-img]: https://api.travis-ci.org/tekgirl77/TM_4_0_Design.svg
 [salle-design-travis-url]: https://travis-ci.org/tekgirl77/TM_4_0_Design
 
