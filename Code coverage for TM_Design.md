@@ -9,3 +9,5 @@ This metric is important because given a method, you can understand how much of 
 We are currently using Coveralls, and has you can see in [here](https://coveralls.io/files/422209834), it shows up in green the current coverage of the file. Note that it shows up in red what sections you are not covering.
 
 If you want to get the code coverage locally for TM_Design, you can run this command _**node/bin/local-code-coverage.sh**_
+
+This command should create a html file called coverage.html.
