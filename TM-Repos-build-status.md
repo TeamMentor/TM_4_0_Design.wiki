@@ -6,7 +6,7 @@ Design files (no data, just design)
 
 | MASTER | DEV     | Michael | Salle |
 |--------|---------|---------|-------|
-| [![Build Status][design-travis-img]][design-travis-url] [![Coverage Status][design-coveralls-img]][design-coveralls-url]      |      [![Build Status][dev-design-travis-img]][michael-design-travis-url]  |    [![Build Status][salle-design-travis-img]][salle-design-travis-url]  |
+| [![Build Status][design-travis-img]][design-travis-url] [![Coverage Status][design-coveralls-img]][design-coveralls-url]      |   [![Build Status][dev-design-travis-img]][design-travis-url]  |    [![Build Status][michael-design-travis-img]][michael-design-travis-url]  | [![Build Status][salle-design-travis-img]][salle-design-travis-url]  |
 
 ####[TM_4_0_GraphDB][graph-url] 
 
