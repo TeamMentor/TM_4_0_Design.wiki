@@ -61,3 +61,23 @@ http://127.0.0.1:1332/data/tm-uno/queries/graph-wide
 Note: if you are on windows, see [this comment](https://github.com/TeamMentor/TM_4_0_Design/issues/81#issuecomment-65005518) for more detailed instructions
 
 If you are still having issues, take a look at the "Errors with the GraphDB" section of [[Troubleshooting running QA scripts]]
+
+
+###prune TM 3.5 db for test users log data
+
+Here is a script that does it
+
+```csharp
+var userName   = "autotest2"; //"tm4bot"
+var tmUser     = userName.tmUser(); 
+tmUser.UserActivities.Clear();
+tmUser.Sessions.Clear();
+return tmUser. event_User_Updated();
+
+//using TeamMentor.CoreLib;
+//O2Ref:TeamMentor.Schemas.dll
+//O2Ref:TeamMentor.Users.dll
+//O2Ref:TeamMentor.Asmx.dll
+
+//https://tmdev01-uno.teammentor.net/rest/tbot/run/User_Raw?user=tm4bot
+```
