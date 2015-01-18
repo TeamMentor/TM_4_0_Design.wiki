@@ -16,6 +16,8 @@ This list contains the mapping of the know security issues that we are aware of 
  * [Run node websites in SSL](https://github.com/TeamMentor/TM_4_0_Design/issues/147)
  * [No security headers](https://github.com/TeamMentor/TM_4_0_Design/issues/208)
  * [Write XSS fuzzing tests for forms used in 4.0](https://github.com/TeamMentor/TM_4_0_Design/issues/210)
+ * [Create a Threat Model for TM 4.0 (Jade, Flare and GraphDB)](https://github.com/TeamMentor/TM_4_0_Design/issues/269)
+ * [Map out current security practices with 'Simplified Implementation of the Microsoft SDL](https://github.com/TeamMentor/TM_4_0_Design/issues/270)
 
 
 ##### Accepted (no fix):
