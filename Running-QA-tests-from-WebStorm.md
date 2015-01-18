@@ -1,6 +1,8 @@
-Once TM Design and TM Graph are installed (see [[How to build and run the QA unit tests]] and [[How to build and run the GraphDB]]) the next step is to set up an IDE to run the tests and write code
+Once TM Design and TM Graph are installed (see [[How to build and run the QA unit tests]] and [[How to build and run the GraphDB]]) the next step is to set up an IDE to run the tests and write code (this page shows how to setup that environment if using WebStorm)
 
-This page shows how to setup WebStorm:
+> See [See http://blog.diniscruz.com/2015/01/achieving-98-code-coverage-by-running.html ](http://blog.diniscruz.com/2015/01/achieving-98-code-coverage-by-running.html) for a video of this environment in action
+
+#### 14 steps to get you writing tests with real-time feedback
 
 1) In WebStorm splash page (or the File menu, if already opened), chose the 'open' option
 
