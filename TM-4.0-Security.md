@@ -20,15 +20,17 @@ This list contains the mapping of the know security issues that we are aware of 
  * Map out current security practices with 'Simplified Implementation of the Microsoft SDL [#270](https://github.com/TeamMentor/TM_4_0_Design/issues/270) 
  * Create a visual map of all dependencies dependencies and review their security status [#275](https://github.com/TeamMentor/TM_4_0_Design/issues/275)
  * Change node dependencies from latest to specific versions [#276](https://github.com/TeamMentor/TM_4_0_Design/issues/276)
+ * Add Authorization layer to TM_Graph [#291](https://github.com/TeamMentor/TM_4_0_Design/issues/291)
+ * Add Authentication layer to GraphDB [#290](https://github.com/TeamMentor/TM_4_0_Design/issues/290)
 
 
 ##### Accepted (no fix):
- * [No protection for CSRF](https://github.com/TeamMentor/TM_4_0_Design/issues/207)
- * [Html Articles can contain XSS exploits](https://github.com/TeamMentor/TM_4_0_Design/issues/211)
+ * No protection for CSRF [#207](https://github.com/TeamMentor/TM_4_0_Design/issues/207)
+ * Html Articles can contain XSS exploits [#211](https://github.com/TeamMentor/TM_4_0_Design/issues/211)
 
 ##### Fixed:
- * [NodeTM should connect to TM 3.5 backend over SSL and authenticate itself through ether SSO or session cookie](https://github.com/TeamMentor/TM_4_0_Design/issues/90)
- * [Support storage of auto tokens in local config file](https://github.com/TeamMentor/TM_4_0_Design/issues/178)
+ * NodeTM should connect to TM 3.5 backend over SSL and authenticate itself through ether SSO or session cookie [#90](https://github.com/TeamMentor/TM_4_0_Design/issues/90)
+ * Support storage of auto tokens in local config file [#178](https://github.com/TeamMentor/TM_4_0_Design/issues/178)
 
 ####TM Attack surface
 
