@@ -1,10 +1,14 @@
 This page contains the current Style guide for the multiple languages used on TM 4.0
 
 ### Jade 
+* use spaces instead of tabs
+* use two spaces for tabbing (instead of 4)
+* all content should be on markdown pages
+* use mixins as much as possible 
 
 ### Coffee-Script
 
-### CoffeeScript Styleguide
+### CoffeeScript
 
 * Set parameter defaults without spaces around the equal sign
     * `clear = (count=1) ->` instead of `clear = (count = 1) ->`
