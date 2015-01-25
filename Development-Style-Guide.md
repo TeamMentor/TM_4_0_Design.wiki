@@ -8,8 +8,6 @@ This page contains the current Style guide for the multiple languages used on TM
 
 ### Coffee-Script
 
-### CoffeeScript
-
 * Set parameter defaults without spaces around the equal sign
     * `clear = (count=1) ->` instead of `clear = (count = 1) ->`
 * Use parentheses if it improves code clarity.
