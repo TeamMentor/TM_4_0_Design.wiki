@@ -27,6 +27,7 @@ This list contains the mapping of the know security issues that we are aware of 
 ##### Accepted (no fix):
  * No protection for CSRF [#207](https://github.com/TeamMentor/TM_4_0_Design/issues/207)
  * Html Articles can contain XSS exploits [#211](https://github.com/TeamMentor/TM_4_0_Design/issues/211)
+ * It is possible to brute force TM Usernames and Passwords [#308](https://github.com/TeamMentor/TM_4_0_Design/issues/308)
 
 ##### Fixed:
  * NodeTM should connect to TM 3.5 backend over SSL and authenticate itself through ether SSO or session cookie [#90](https://github.com/TeamMentor/TM_4_0_Design/issues/90)
