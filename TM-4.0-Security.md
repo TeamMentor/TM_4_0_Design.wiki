@@ -8,6 +8,7 @@ This list contains the mapping of the know security issues that we are aware of 
 
 ##### Under review:
 * GraphDB randomly fails. [#191](https://github.com/TeamMentor/TM_4_0_Design/issues/191)
+* Vulnerable to directory traversal [#335](https://github.com/TeamMentor/TM_4_0_Design/issues/335)
 
 ##### To fix / to do:
  * Due to NodeJs Express static mapper, TM Design allows download of static files [#206](https://github.com/TeamMentor/TM_4_0_Design/issues/206)
