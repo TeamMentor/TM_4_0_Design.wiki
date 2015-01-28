@@ -7,12 +7,12 @@ This list contains the mapping of the know security issues that we are aware of 
 * the ones that have been fixed 
 
 ##### Under review:
-* Due to NodeJs Express static mapper, TM Design allows download of static files [#206](https://github.com/TeamMentor/TM_4_0_Design/issues/206)
 * GraphDB randomly fails. [#191](https://github.com/TeamMentor/TM_4_0_Design/issues/191)
-* Express Session is using a weak and shared secret [#209](https://github.com/TeamMentor/TM_4_0_Design/issues/209)
-* Express is running under debug mode [#239](https://github.com/TeamMentor/TM_4_0_Design/issues/239)
 
 ##### To fix / to do:
+ * Due to NodeJs Express static mapper, TM Design allows download of static files [#206](https://github.com/TeamMentor/TM_4_0_Design/issues/206)
+ * Express Session is using a weak and shared secret [#209](https://github.com/TeamMentor/TM_4_0_Design/issues/209)
+ * Express is running under debug mode [#239](https://github.com/TeamMentor/TM_4_0_Design/issues/239)
  * Run node websites in SSL [#147](https://github.com/TeamMentor/TM_4_0_Design/issues/147) 
  * No security headers [#208](https://github.com/TeamMentor/TM_4_0_Design/issues/208)
  * Write XSS fuzzing tests for forms used in 4.0 [#210](https://github.com/TeamMentor/TM_4_0_Design/issues/210) 
@@ -22,7 +22,7 @@ This list contains the mapping of the know security issues that we are aware of 
  * Change node dependencies from latest to specific versions [#276](https://github.com/TeamMentor/TM_4_0_Design/issues/276)
  * Add Authorization layer to TM_Graph [#291](https://github.com/TeamMentor/TM_4_0_Design/issues/291)
  * Add Authentication layer to GraphDB [#290](https://github.com/TeamMentor/TM_4_0_Design/issues/290)
-
+ * Review TM Design 'REST proxying' of requests to TM Graph, and check for URL Path manipulations [#325](https://github.com/TeamMentor/TM_4_0_Design/issues/325)
 
 ##### Accepted (no fix):
  * No protection for CSRF [#207](https://github.com/TeamMentor/TM_4_0_Design/issues/207)
