@@ -27,6 +27,7 @@ This list contains the mapping of the know security issues that we are aware of 
  * Create an input validator for TMDesign URLs [#364](https://github.com/TeamMentor/TM_4_0_Design/issues/364)
  * Remove hard-coded account details from TM_Design [#368](https://github.com/TeamMentor/TM_4_0_Design/issues/368)
  * Add capability to programatically extract the parms used by exposed URLs [#369](https://github.com/TeamMentor/TM_4_0_Design/issues/369)
+ * Add a global parameter filter to TM_Design, with a first implementation of MaxSize [#370](https://github.com/TeamMentor/TM_4_0_Design/issues/370)
 
 ##### Accepted (no fix):
  * No protection for CSRF [#207](https://github.com/TeamMentor/TM_4_0_Design/issues/207)
