@@ -25,6 +25,8 @@ This list contains the mapping of the know security issues that we are aware of 
  * Add Authentication layer to GraphDB [#290](https://github.com/TeamMentor/TM_4_0_Design/issues/290)
  * Review TM Design 'REST proxying' of requests to TM Graph, and check for URL Path manipulations [#325](https://github.com/TeamMentor/TM_4_0_Design/issues/325)
  * Create an input validator for TMDesign URLs [#364](https://github.com/TeamMentor/TM_4_0_Design/issues/364)
+ * Remove hard-coded account details from TM_Design [#368](https://github.com/TeamMentor/TM_4_0_Design/issues/368)
+ * Add capability to programatically extract the parms used by exposed URLs [#369](https://github.com/TeamMentor/TM_4_0_Design/issues/369)
 
 ##### Accepted (no fix):
  * No protection for CSRF [#207](https://github.com/TeamMentor/TM_4_0_Design/issues/207)
