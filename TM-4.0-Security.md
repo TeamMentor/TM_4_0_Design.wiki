@@ -8,7 +8,6 @@ This list contains the mapping of the know security issues that we are aware of 
 
 ##### Under review:
 * GraphDB randomly fails. [#191](https://github.com/TeamMentor/TM_4_0_Design/issues/191)
-* Vulnerable to directory traversal [#335](https://github.com/TeamMentor/TM_4_0_Design/issues/335)
 
 ##### To fix / to do:
  * Due to NodeJs Express static mapper, TM Design allows download of static files [#206](https://github.com/TeamMentor/TM_4_0_Design/issues/206)
@@ -28,6 +27,7 @@ This list contains the mapping of the know security issues that we are aware of 
  * Remove hard-coded account details from TM_Design [#368](https://github.com/TeamMentor/TM_4_0_Design/issues/368)
  * Add capability to programatically extract the parms used by exposed URLs [#369](https://github.com/TeamMentor/TM_4_0_Design/issues/369)
  * Add a global parameter filter to TM_Design, with a first implementation of MaxSize [#370](https://github.com/TeamMentor/TM_4_0_Design/issues/370)
+* Edit Add Unit Test to confirm that there are no raw-html outputs inside all Jade Pages [#385](https://github.com/TeamMentor/TM_4_0_Design/issues/385)
 
 ##### Accepted (no fix):
  * No protection for CSRF [#207](https://github.com/TeamMentor/TM_4_0_Design/issues/207)
@@ -37,6 +37,7 @@ This list contains the mapping of the know security issues that we are aware of 
 ##### Fixed:
  * NodeTM should connect to TM 3.5 backend over SSL and authenticate itself through ether SSO or session cookie [#90](https://github.com/TeamMentor/TM_4_0_Design/issues/90)
  * Support storage of auto tokens in local config file [#178](https://github.com/TeamMentor/TM_4_0_Design/issues/178)
+ * Vulnerable to directory traversal [#335](https://github.com/TeamMentor/TM_4_0_Design/issues/335)
 
 ####TM Attack surface
 
