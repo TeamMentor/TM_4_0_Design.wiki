@@ -28,6 +28,7 @@ This list contains the mapping of the know security issues that we are aware of 
  * Add capability to programatically extract the parms used by exposed URLs [#369](https://github.com/TeamMentor/TM_4_0_Design/issues/369)
  * Add a global parameter filter to TM_Design, with a first implementation of MaxSize [#370](https://github.com/TeamMentor/TM_4_0_Design/issues/370)
 * Edit Add Unit Test to confirm that there are no raw-html outputs inside all Jade Pages [#385](https://github.com/TeamMentor/TM_4_0_Design/issues/385)
+* Do a security review/test on markdown engines and pick a safe one [#386](https://github.com/TeamMentor/TM_4_0_Design/issues/386)
 
 ##### Accepted (no fix):
  * No protection for CSRF [#207](https://github.com/TeamMentor/TM_4_0_Design/issues/207)
