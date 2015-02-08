@@ -21,15 +21,19 @@ vi .tm.config.json
 ```
 
 Copy and paste the below into the config file. 
+
 Note that this sets the library to be Lib_UNO, for which you will need appropriate github credentials. You may also replace it with Lib_Vulnerability library, which is our free version.
+
 Also note that this will put the cached content into TM_4_0_GraphDB/.tmCache/_TM_3_5_Content
 
+```
 {
   "tm_3_5_Server": "https://tmdev01-uno.teammentor.net",
   "content_Folder": "./.tmCache/_TM_3_5_Content",
   "default_Repo": "https://github.com/TMContent/Lib_UNO.git",
   "current_Library": "Lib_UNO"
 }
+```
 
 3. Save the config file, cd to the TM_4_0_GraphDB directory and run tests
 
