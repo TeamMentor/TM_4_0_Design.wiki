@@ -18,7 +18,7 @@ npm install
 ```
 cd ..
 vi .tm.config.json
-...
+```
 
 Copy and paste the below into the config file. 
 Note that this sets the library to be Lib_UNO, for which you will need appropriate github credentials. You may also replace it with Lib_Vulnerability library, which is our free version.
