@@ -45,7 +45,7 @@ npm test
 If you are using Lib_Uno, you will be asked for github credentials. Input them when requested. The tests will download the library and make all the necessary preparations to run the server. 
 
 4. Validate that tests completed successfully. You should see that none of the tests failed.
-,,,
+```
   ․ utils | Data-Import-Util.test core graph_From_Data: 0ms
   ․ utils | Data-Import-Util.test core graph_From_Data (subject with long string): 0ms
 
