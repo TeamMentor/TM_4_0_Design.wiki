@@ -1,64 +1,59 @@
-This is how to install the [TM_4_0_GraphDB](https://github.com/TeamMentor/TM_4_0_GraphDB) on OSX
+This is how to install the [TM_4_0_GraphDB](https://github.com/TeamMentor/TM_4_0_GraphDB) on OSX/Linux/Windows (On Windows use the Git Bash shell for the steps below)
 
-1. clone repo, install dependencies and start server
+0. On Windows only, if running npm for the first time create an npm directory in AppData\Local
+```
+mkdir /Users/<Username>/AppData/Local/npm
+```
+
+1. clone repo and install dependencies
 
 ```sh
 git clone git@github.com:TeamMentor/TM_4_0_GraphDB.git
 cd TM_4_0_GraphDB
 npm install
-npm run dev
 ```
 
-2. Create a user and generate an auth token for the user in TM 3.5 backend
+2. Generate .tm.conifg.json config file with the right github library repository in a directory below TM_4_0_GraphDB
 
-To create token.
-
-1. Create the user
-2. Execute the below from this link: https://tmdev01-uno.teammentor.net/html_pages/ControlPanel/CSharp_REPL/Repl.html
-
-NOTE: Use the appropriate 3.5 backend URL above and  replace "username" with the username created in the script below, make sure to keep the quotes.
-
-```csharp
-var tmUser     = "<username>".tmUser();
-var authToken  = tmUser.add_AuthToken();
-return authToken;
-
-//using TeamMentor.CoreLib;
-//O2Ref:TeamMentor.Schemas.dll
-//O2Ref:TeamMentor.Users.dll
-//O2Ref:TeamMentor.Asmx.dll
 ```
+cd ..
+vi .tm.config.json
+...
 
-3. Put the generated token into the config file .tm-Config in the root directory of GraphDB
-File should look like this.
+Copy and paste the below into the config file. 
+Note that this sets the library to be Lib_UNO, for which you will need appropriate github credentials. You may also replace it with Lib_Vulnerability library, which is our free version.
+Also note that this will put the cached content into TM_4_0_GraphDB/.tmCache/_TM_3_5_Content
 
-```json
 {
-  "tm_User": {
-                "username": "<tm_userName>",
-                "token": "<token>"
-             }
+  "tm_3_5_Server": "https://tmdev01-uno.teammentor.net",
+  "content_Folder": "./.tmCache/_TM_3_5_Content",
+  "default_Repo": "https://github.com/TMContent/Lib_UNO.git",
+  "current_Library": "Lib_UNO"
 }
+
+3. Save the config file, cd to the TM_4_0_GraphDB directory and run tests
+
+```
+cd TM_4_0_GraphDB
+npm test
 ```
 
+If you are using Lib_Uno, you will be asked for github credentials. Input them when requested. The tests will download the library and make all the necessary preparations to run the server. 
 
-2. trigger a DB load and rebuild (first time this might take about 1m)
+4. Validate that tests completed successfully. You should see that none of the tests failed.
+,,,
+  ․ utils | Data-Import-Util.test core graph_From_Data: 0ms
+  ․ utils | Data-Import-Util.test core graph_From_Data (subject with long string): 0ms
 
-```sh
-http://127.0.0.1:1332/data/tm-uno
+  163 passing (26s)
+  2 pending
 ```
-which will build the DB and look like this (first time might take about 1 or 2 minutes)
 
-![image](https://cloud.githubusercontent.com/assets/656739/5497163/ad4678f2-8706-11e4-9bf9-7520a527dab3.png)
+5. Start the server
 
-3. confirm that is loaded ok:
 ```
-http://127.0.0.1:1332/data/tm-uno/queries/graph-wide
+npm start
 ```
-![image](https://cloud.githubusercontent.com/assets/656739/5497179/db4ecdd0-8706-11e4-9fe3-c43a5f6eaf51.png)
-
-
-Note: if you are on windows, see [this comment](https://github.com/TeamMentor/TM_4_0_Design/issues/81#issuecomment-65005518) for more detailed instructions
 
 If you are still having issues, take a look at the "Errors with the GraphDB" section of [[Troubleshooting running QA scripts]]
 
