@@ -14,17 +14,6 @@ The main difference is the addition of JavaScript, HTML5 and CSS3 to Flare, whic
 
 At the moment, we're ironing out basic bugs and issues that will affect the overall user experience of TEAM Mentor. This mostly relates to mobile solutions that make the application as easy as possible to use. You can follow issues relating to Flare's design and story on the [TEAM Mentor master branch](https://github.com/TeamMentor/Master/labels/Action%3A%20Design). You can also follow the team working on immediate issues created by staff and users on the [4.0 branch](https://github.com/TeamMentor/TM_4_0_Design/issues).
 
-### Screenshots and Storyboards
+### What does Flare look like?
 
-We're not quite ready to show those yet :) 
- 
-
-> TO DO: 
-> * This page should contain all the latest information and screenshots about TM 4.0 Flare (and be up-to-date with the latest ideas/developments)
-> * Start with an explanation of what Flare is
-> * Document the main areas (and differences with Jade)
-> * Add as many screenshots as possible
-> * link to relevant GH issues and stories
-> * This page should be written in away that it can be shared with existing/potential TM clients, which ask questions like:
-> * will the next version of TM have 'social features'?
-> * will the next version of TM have the ability to 'like' an article (both are questions I was asked today)
+You van view the Storyboards and Mock Ups [here](https://github.com/TeamMentor/WhatsCookin/blob/master/Storyboards/UI%20Storyboards.pdf). (Note: If you don't have access to the private repo, you won't be able to see the files. Sorry :) )
