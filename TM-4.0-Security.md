@@ -42,7 +42,7 @@ This list contains the mapping of the know security issues that we are aware of 
 
 ####TM Attack surface
 
-See the test [routes.test.coffee](https://github.com/TeamMentor/TM_4_0_Design/blob/master/node/tests/routes/routes.test.coffee#L5-L35) for the full mapping of all actions possible (i.e. the attack surface)
+See the test [routes.test.coffee](https://github.com/TeamMentor/TM_4_0_Design/blob/master/test/routes/routes.test.coffee#L3-L48) for the full mapping of all actions possible (i.e. the attack surface)
 
 ####Reporting a security vulnerability in TM 4.0
 
