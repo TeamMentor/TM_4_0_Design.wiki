@@ -13,6 +13,7 @@ This page contains the current Style guide for the multiple languages used on TM
 * Use parentheses if it improves code clarity.
 * Prefer alphabetic keywords to symbolic keywords:
     * `a is b` instead of `a == b`
+    * `a isnt b` instead of `a != b`
 * Avoid spaces inside the curly-braces of hash literals:
     * `{a: 1, b: 2}` instead of `{ a: 1, b: 2 }`
 * Include a single line of whitespace between methods.
