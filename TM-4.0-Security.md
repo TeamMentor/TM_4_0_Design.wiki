@@ -39,6 +39,7 @@ This list contains the mapping of the know security issues that we are aware of 
  * NodeTM should connect to TM 3.5 backend over SSL and authenticate itself through ether SSO or session cookie [#90](https://github.com/TeamMentor/TM_4_0_Design/issues/90)
  * Support storage of auto tokens in local config file [#178](https://github.com/TeamMentor/TM_4_0_Design/issues/178)
  * Vulnerable to directory traversal [#335](https://github.com/TeamMentor/TM_4_0_Design/issues/335)
+* Seaching for HTML tags causes large number of results, it's slow and causes DoS [#753](https://github.com/TeamMentor/TM_4_0_Design/issues/753)
 
 ####TM Attack surface
 
