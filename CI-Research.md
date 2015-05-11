@@ -9,6 +9,6 @@ Online Services tested during CI Research (with account created):
 The ones currently in use
 - http://appveyor.com
 - https://aws.amazon.com
-- travis-ci.org
-- azure.microsoft.com
+- https://travis-ci.org
+- https://azure.microsoft.com
 - https://www.digitalocean.com
