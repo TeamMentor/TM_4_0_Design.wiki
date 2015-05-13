@@ -25,4 +25,9 @@ Resolving deltas: 100% (93/93), done.
 Checking connectivity... done.
 ```
 3.run **npm install**
+
 4.run **npm start**
+
+Now if you click in the link again this time you should be able to get the documentation guidance as depicted below : 
+
+![screen shot 2015-05-13 at 07 31 41](https://cloud.githubusercontent.com/assets/1732035/7611514/25d80a80-f942-11e4-80c7-36c93befde0c.png)
