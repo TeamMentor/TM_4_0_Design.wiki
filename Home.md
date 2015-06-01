@@ -1,6 +1,6 @@
 Welcome to the TM_4_0_Design wiki!
 
-We are starting to use https://securityinnovation.slack.com/ for team colaboration
+We use https://securityinnovation.slack.com/ for team collaboration.
 
 ####When the local dev code does run
 See the [[TM-Repos-build-status]] page for the build status of the 4.0 repos, and if that is all passing, usually the solution is to run ```npm install```
